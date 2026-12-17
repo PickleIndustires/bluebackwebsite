@@ -1614,3 +1614,34 @@ h3{font-weight:700}
 
 /* Keep the existing logo legible in the smallest header. */
 @media(max-width:400px){.nav-brand-text{font-size:1rem;max-width:150px}.nav-brand{flex-shrink:1}.nav-header-actions{flex-shrink:0}}
+
+/* Interior-page density pass: leave the approved homepage and heroes untouched. */
+body:not(.home-page) main > .section {
+  padding-block: clamp(2rem, 3.5vw, 3.25rem);
+}
+body:not(.home-page) main .bullet-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .55rem 2rem;
+  margin-top: 1rem;
+}
+body:not(.home-page) main .icon-list {
+  gap: .5rem 1.5rem;
+  margin: 1rem 0 .5rem;
+}
+/* Multi-column inline intent was ignored because icon-list uses CSS Grid. */
+body:not(.home-page) main .icon-list[style*="columns:2"] {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+}
+@media (min-width: 1050px) {
+  body:not(.home-page) main section[aria-labelledby="cservices-heading"] .icon-list[style*="columns:2"] {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 640px) {
+  body:not(.home-page) main .bullet-grid,
+  body:not(.home-page) main .icon-list[style*="columns:2"] {
+    grid-template-columns: minmax(0, 1fr);
+    gap: .55rem;
+  }
+}
