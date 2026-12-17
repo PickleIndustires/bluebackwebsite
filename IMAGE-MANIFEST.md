@@ -63,3 +63,8 @@ They were replaced with real Blue Back assets: `hero-3.jpg` (real maintained law
 ## Naming
 
 Files were **not renamed** in this pass. The existing `hero-N.jpg` / `service-*.jpg` naming is not fully descriptive, but 20+ HTML files and this manifest already reference the current names consistently, and a rename pass touches every reference at once — worth doing as a deliberate follow-up (with a redirect-free, single-commit rename + find/replace) rather than folded into this content rebuild, where it would have added risk without a functional benefit.
+
+
+## 2027 brand refresh
+
+Eight owner-supplied photos added as optimized WebP assets in images/bbl-*.webp. Daytime estate is the homepage headliner; sunset estate is the estate management headliner. Hydroseeding, sod, leaf vacuum, residential mowing and autumn grounds images supplement the work portfolio and related services. New homepage share image: images/og/bbl-home-2027.jpg. No property addresses or client names added. Stock commercial-snow photo removed from active snow page.
