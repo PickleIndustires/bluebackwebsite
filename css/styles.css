@@ -302,7 +302,6 @@ a:hover { color: var(--sky-dark); }
   transform: translateY(-50%);
   z-index: 3;
   background: rgba(255,255,255,.18);
-  backdrop-filter: blur(4px);
   border: 2px solid rgba(255,255,255,.55);
   color: var(--white);
   width: 50px;
@@ -439,7 +438,6 @@ a:hover { color: var(--sky-dark); }
 }
 .why-card {
   background: rgba(255,255,255,.12);
-  backdrop-filter: blur(10px);
   border: 1px solid rgba(255,255,255,.25);
   border-radius: var(--r-lg);
   padding: 2rem 1.5rem;
@@ -543,8 +541,7 @@ a:hover { color: var(--sky-dark); }
   object-fit: cover;
   transition: transform var(--ease);
 }
-.gallery-item:hover img,
-.gallery-item:focus-visible img { transform: scale(1.06); }
+
 .gallery-item:focus-visible { outline: 3px solid var(--sky-dark); outline-offset: 2px; }
 
 .gallery-item-video::after {
@@ -1587,7 +1584,7 @@ h3{font-weight:700}
 .photo-tile h3{font-family:var(--display);font-size:clamp(1.9rem,3vw,2.6rem);line-height:1;color:white;font-weight:700}
 .photo-tile p{font-size:.93rem;color:white;line-height:1.5;margin-top:.4rem}
 .photo-tile span{position:absolute;right:1.5rem;bottom:1.5rem;color:var(--sky);font-size:2rem;line-height:1}
-.photo-tile:hover{color:white}.photo-tile:hover img{transform:scale(1.025)}
+.photo-tile:hover{color:white}
 .home-service-note{margin-top:1.3rem;color:var(--text-muted);font-size:.9rem}
 .home-editorial{background:var(--text);color:white;display:grid;grid-template-columns:1.12fr 1fr}
 .home-editorial-image{min-height:390px;overflow:hidden}
