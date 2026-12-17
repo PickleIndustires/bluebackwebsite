@@ -94,9 +94,9 @@
     WINTER: {
       id: 'winter-active-2026',
       banner: {
-        message: 'Snow and ice management is in active winter service.',
-        ctaText: 'Request a Snow & Ice Site Walk',
-        ctaHref: '/commercial.html#commercial-inquiry'
+        message: 'Winter service is underway.',
+        ctaText: 'Explore Snow & Ice Service',
+        ctaHref: '/snow-ice-management.html'
       },
       homepage: {
         eyebrow: 'Winter Property Management',
@@ -128,7 +128,7 @@
   };
 
   /* Edit this array to control what's live sitewide right now. */
-  var ACTIVE_SEASONAL_CAMPAIGNS = ['FALL', 'SNOW_PRESEASON'];
+  var ACTIVE_SEASONAL_CAMPAIGNS = ['WINTER'];
 
   function getActiveCampaigns() {
     return ACTIVE_SEASONAL_CAMPAIGNS
@@ -597,3 +597,4 @@
     });
   }
 }());
+

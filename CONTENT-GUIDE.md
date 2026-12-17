@@ -125,3 +125,8 @@ If you add a brand-new page, also add it to `sitemap.xml` and, if it's part of p
 ## Technical debt worth knowing about
 
 The header and footer are duplicated verbatim across all 18 HTML files (this matches how the site worked before this rebuild — no build step, no templating). A page-generation script used to build this rebuild consistently lives outside the repo (it was an authoring tool only, not a runtime dependency). If the site ever needs a global nav change again across many pages at once, consider introducing a minimal static-site generator (e.g., 11ty) at that point — not before, since it's not needed for the current page count and would be a bigger change than this rebuild's scope.
+
+
+## 2027 homepage refresh
+
+Homepage uses a real <img class="home-hero-photo"> rather than a CSS background. Update the image, alt, matching image preload and social sharing metadata together. Estate hero remains a CSS background. The homepage no longer duplicates the seasonal banner as a separate campaign section. Shared navigation is kept in the HTML for no-JavaScript access; update the common markup together.
